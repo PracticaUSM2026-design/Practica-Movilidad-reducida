@@ -1,0 +1,4 @@
+crutches
+person
+walking_frame
+wheelchair

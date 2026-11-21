@@ -1,0 +1,13 @@
+train:
+  - C:\Users\AyudantesyPractica\Desktop\mobility_Aids\Dataset_YOLO_4Clases\images\train
+  - C:\Users\AyudantesyPractica\Desktop\videos_sinteticos_metro_etiquetados\Dataset_Sintetico_Listo\images\train
+
+val:
+  - C:\Users\AyudantesyPractica\Desktop\mobility_Aids\Dataset_YOLO_4Clases\images\train
+
+nc: 4
+names:
+  0: persona
+  1: silla_de_ruedas
+  2: baston_muleta
+  3: andador
